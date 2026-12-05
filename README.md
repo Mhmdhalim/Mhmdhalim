@@ -33,7 +33,7 @@ automating workflows, and exploring new technologies.
 - 📊 Interested in data analytics and visualization.
 - 🤖 Exploring AI integration and automation.
 - 🧩 Practicing data structures and algorithms.
-- 🌱 Currently expanding my knowledge of Java, Go, C, and C++.
+- 🌱 Currently expanding my knowledge of Java, Go, and C.
 - 💼 Open to software engineering and data-related internships.
 
 ---
