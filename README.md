@@ -1,13 +1,4 @@
 <div align="center">
-  <img
-    src="boy.png"
-    style="max-width: 100%; height: 250px;"
-    alt="cartoon developer"
-  />
-</div>
-
-
-<div align="center">
 
   <img src="boy.png" height="230" alt="Developer" />
 
