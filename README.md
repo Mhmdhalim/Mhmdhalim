@@ -124,16 +124,4 @@ automating workflows, and exploring new technologies.
   <img width="95%" 
   src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mhmdhalim&theme=github_dark" />
 
-  <img width="47%" 
-  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mhmdhalim&theme=github_dark" />
-
 </div>
-
-<div align="center">
-
-  <h3>Always learning. Always building.</h3>
-
-  <img src="https://komarev.com/ghpvc/?username=Mhmdhalim&color=blue&style=flat-square&label=Profile+Views" />
-
-</div>
-
