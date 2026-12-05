@@ -125,21 +125,9 @@ automating workflows, and exploring new technologies.
   src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mhmdhalim&theme=github_dark" />
 
   <img width="47%" 
-  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mhmdhalim&theme=github_dark" />
-
-  <img width="47%" 
   src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mhmdhalim&theme=github_dark" />
 
 </div>
-
-### 📈 Contribution Activity
-
-<div align="center">
-  <img width="95%" 
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Mhmdhalim&theme=github-compact&hide_border=true" />
-</div>
-
----
 
 <div align="center">
 
